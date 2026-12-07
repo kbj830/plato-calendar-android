@@ -1,0 +1,20 @@
+<resources>
+    <style name="CalendarTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:alertDialogTheme">@style/CalendarDialog</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:colorAccent">#2355A0</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="CalendarDialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#2355A0</item>
+        <item name="android:buttonBarButtonStyle">@style/DialogButton</item>
+        <item name="android:textColorPrimary">#172635</item>
+    </style>
+    <style name="DialogButton" parent="@android:style/Widget.Material.Button">
+        <item name="android:backgroundTint">#2355A0</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>
